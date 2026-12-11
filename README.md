@@ -4,6 +4,12 @@
 
 > 单仓库同时包含前端页面与 Node.js 后端 API，零配置即可本地运行，可一键部署到 Vercel，配套免费数据库方案。
 
+## 🔗 在线演示
+
+- **Vercel 线上地址**：https://crossborder-hub.vercel.app/
+- **GitHub 仓库**：https://github.com/auulb/crossborder-hub
+- 已部署到生产环境，6 个页面与全部 API 均返回 200，看板自动灌入演示数据（8 店铺 / 24 商品 / 46 订单）。
+
 ---
 
 ## 1. 为什么选这个项目（面试对照点）
